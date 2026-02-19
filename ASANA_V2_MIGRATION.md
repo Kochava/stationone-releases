@@ -94,13 +94,16 @@ The following V1 tools have been removed in V2. If you rely on these features, p
    - Click "Connect"
    - Follow the OAuth authorization flow
 
-3. **Update AI prompts** (if applicable):
-   - Remove `asana_` prefix from tool names in any saved prompts or workflows
+3. **Update Agent Workflows** (if applicable):
+   - In Agent Forge, for agents that were using Asana tools, go to Edit agent
+   - In the Workflows section, click on the Step(s) using Asana
+   - Select the Tools button and ensure the new Asana tools are selected
+   - Also remove the `asana_` prefix from any tool names referenced in the Prompt
    - Example: Change `asana_create_task` to `create_task`
 
 ### Testing Your Migration
 
-After connecting to V2, test basic functionality:
+After connecting to V2, test basic functionality in a chat:
 
 ```
 Create a task called "Test V2 Migration" in [your project]
@@ -134,4 +137,4 @@ If the task is created successfully, your migration is complete!
 
 ---
 
-**Last Updated**: February 16, 2026
+**Last Updated**: February 19, 2026
